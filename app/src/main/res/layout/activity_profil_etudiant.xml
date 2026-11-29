@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mon_profil"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary" />
+
+        <EditText
+            android:id="@+id/etNom"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/nom"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etPrenom"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/prenom"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etUniversite"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/universite"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etFiliere"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/filiere"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etNiveau"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/niveau"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etCompetences"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/competences"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle"
+            android:gravity="top" />
+
+        <EditText
+            android:id="@+id/etBio"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/bio"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle"
+            android:gravity="top" />
+
+        <TextView
+            android:id="@+id/tvCv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/aucun_cv"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnChoisirCv"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:text="@string/choisir_cv"
+            android:textColor="@color/primary"
+            android:background="@drawable/inputstyle" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnEnregistrer"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:text="@string/enregistrer"
+            android:textColor="@color/white"
+            android:background="@drawable/btnstyle" />
+
+    </LinearLayout>
+
+</ScrollView>

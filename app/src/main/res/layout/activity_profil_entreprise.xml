@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mon_profil"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary" />
+
+        <EditText
+            android:id="@+id/etEntreprise"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/nom_entreprise"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etSecteur"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/secteur"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etAdresse"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/adresse"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etSiteWeb"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/site_web"
+            android:inputType="textUri"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="15dp"
+            android:hint="@string/description"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle"
+            android:gravity="top" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnEnregistrer"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:text="@string/enregistrer"
+            android:textColor="@color/white"
+            android:background="@drawable/btnstyle" />
+
+    </LinearLayout>
+
+</ScrollView>

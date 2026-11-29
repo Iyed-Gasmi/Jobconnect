@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:text="@string/publier_offre" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/etEntreprise"
+            android:layout_marginTop="15dp"
+            android:hint="@string/nom_entreprise"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/etTitre"
+            android:layout_marginTop="15dp"
+            android:hint="@string/titre_offre"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/type_offre"
+            android:textStyle="bold"
+            android:textColor="@color/text" />
+
+        <RadioGroup
+            android:id="@+id/rgType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbStage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/type_stage"
+                android:textColor="@color/text" />
+
+            <RadioButton
+                android:id="@+id/rbFreelance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/type_freelance"
+                android:textColor="@color/text" />
+
+            <RadioButton
+                android:id="@+id/rbEmploi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/type_emploi"
+                android:textColor="@color/text" />
+
+        </RadioGroup>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/etDomaine"
+            android:layout_marginTop="15dp"
+            android:hint="@string/domaine"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/etLieu"
+            android:layout_marginTop="15dp"
+            android:hint="@string/lieu"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:id="@+id/etDescription"
+            android:layout_marginTop="15dp"
+            android:hint="@string/description"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/gray"
+            android:background="@drawable/inputstyle"
+            android:gravity="top" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/btnDate"
+            android:layout_marginTop="15dp"
+            android:text="@string/choisir_date"
+            android:textColor="@color/primary"
+            android:background="@drawable/inputstyle" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:id="@+id/btnPublier"
+            android:layout_marginTop="25dp"
+            android:text="@string/publier"
+            android:textColor="@color/white"
+            android:background="@drawable/btnstyle" />
+
+    </LinearLayout>
+
+</ScrollView>

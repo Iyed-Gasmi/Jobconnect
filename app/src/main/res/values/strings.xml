@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">JobConnect</string>
+
+    <string name="bienvenue">Bienvenue !</string>
+    <string name="accueil_description">Trouvez un stage, une mission freelance ou un emploi.</string>
+    <string name="explorer_offres">Explorer les offres</string>
+    <string name="publier_offre">Publier une offre</string>
+    <string name="mes_candidatures">Mes candidatures</string>
+    <string name="mon_profil">Mon profil</string>
+    <string name="deconnexion">Déconnexion</string>
+    <string name="bientot">Bientôt disponible</string>
+
+    <string name="titre_inscription">Créer un compte</string>
+    <string name="titre_connexion">Bienvenue sur JobConnect</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="email">Adresse e-mail</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="confirmation_mdp">Confirmer le mot de passe</string>
+    <string name="choisir_role">Choisissez votre rôle</string>
+    <string name="role_etudiant">Étudiant</string>
+    <string name="role_recruteur">Recruteur</string>
+    <string name="inscrire">S\'inscrire</string>
+    <string name="connecter">Se connecter</string>
+    <string name="creer_compte">Pas de compte ? Créer un compte</string>
+
+    <string name="champ_obligatoire">Champ obligatoire</string>
+    <string name="erreur_email">Adresse e-mail invalide</string>
+    <string name="erreur_mdp">8 caractères minimum</string>
+    <string name="erreur_confirmation">Les mots de passe sont différents</string>
+    <string name="erreur_role">Choisissez un rôle</string>
+    <string name="erreur_inscription">Inscription impossible. Cet e-mail est peut-être déjà utilisé.</string>
+    <string name="erreur_connexion">E-mail ou mot de passe incorrect, ou compte désactivé</string>
+    <string name="inscription_reussie">Compte créé avec succès</string>
+
+    <!-- Offres -->
+    <string name="offres_disponibles">Offres disponibles</string>
+    <string name="aucune_offre">Aucune offre pour le moment</string>
+    <string name="nom_entreprise">Nom de l\'entreprise</string>
+    <string name="titre_offre">Titre de l\'offre</string>
+    <string name="type_offre">Type d\'offre</string>
+    <string name="type_stage">Stage</string>
+    <string name="type_freelance">Freelance</string>
+    <string name="type_emploi">Emploi</string>
+    <string name="domaine">Domaine (filière)</string>
+    <string name="lieu">Lieu</string>
+    <string name="description">Description</string>
+    <string name="choisir_date">Choisir la date limite</string>
+    <string name="date_choisie">Date limite : %1$s</string>
+    <string name="publier">Publier</string>
+    <string name="offre_publiee">Offre publiée</string>
+    <string name="erreur_type">Choisissez un type d\'offre</string>
+    <string name="erreur_date">Choisissez la date limite</string>
+    <string name="erreur_publication">Publication impossible</string>
+    <string name="detail_infos">Type : %1$s\nDomaine : %2$s\nLieu : %3$s\nDate limite : %4$s</string>
+    <string name="postuler">Postuler</string>
+
+    <!-- Profils -->
+    <string name="universite">Université</string>
+    <string name="filiere">Filière</string>
+    <string name="niveau">Niveau</string>
+    <string name="competences">Compétences</string>
+    <string name="bio">Présentation</string>
+    <string name="aucun_cv">Aucun CV ajouté</string>
+    <string name="cv_ajoute">CV ajouté ✓</string>
+    <string name="choisir_cv">Choisir un CV (PDF)</string>
+    <string name="secteur">Secteur d\'activité</string>
+    <string name="adresse">Adresse</string>
+    <string name="site_web">Site web</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="profil_enregistre">Profil enregistré</string>
+    <string name="erreur_enregistrement">Enregistrement impossible</string>
+    <string name="erreur_nom_prenom">Le nom et le prénom sont obligatoires</string>
+    <string name="erreur_nom_entreprise">Le nom de l\'entreprise est obligatoire</string>
+    <string name="erreur_cv">Impossible d\'ajouter le CV</string>
+
+    <!-- Candidatures -->
+    <string name="aucune_candidature">Aucune candidature pour le moment</string>
+    <string name="candidature_envoyee">Candidature envoyée</string>
+    <string name="deja_postule">Vous avez déjà postulé à cette offre</string>
+    <string name="offre_fermee">Cette offre n\'est plus ouverte</string>
+    <string name="cv_obligatoire">Ajoutez d\'abord votre CV, puis revenez et cliquez sur Postuler</string>
+    <string name="erreur_candidature">Candidature impossible</string>
+
+</resources>

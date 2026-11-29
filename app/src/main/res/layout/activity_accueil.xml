@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Logo / Nom application -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:gravity="center"
+                android:layout_marginTop="20dp"/>
+
+            <!-- Image du logo -->
+            <ImageView
+                android:id="@+id/ivLogo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="15dp"
+                android:src="@drawable/jobconnect"
+                android:contentDescription="@string/app_name"/>
+
+            <!-- Bienvenue -->
+            <TextView
+                android:id="@+id/tvBienvenue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/bienvenue"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/text"
+                android:gravity="center"
+                android:layout_marginTop="45dp"/>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/accueil_description"
+                android:textSize="16sp"
+                android:textColor="@color/text"
+                android:gravity="center"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="35dp"/>
+
+            <!-- Explorer les offres -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnExplorerOffres"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/explorer_offres"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:background="@drawable/btnstyle"/>
+
+            <!-- Publier une offre -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPublierOffre"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/publier_offre"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/btnstyle"/>
+
+            <!-- Mes candidatures -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMesCandidatures"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/mes_candidatures"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/btnstyle"/>
+
+            <!-- Mon profil -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnProfil"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/mon_profil"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/btnstyle"/>
+
+            <!-- Déconnexion -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDeconnexion"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="@string/deconnexion"
+                android:layout_marginTop="35dp"
+                android:textColor="@color/primary"
+                android:background="@drawable/inputstyle"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
